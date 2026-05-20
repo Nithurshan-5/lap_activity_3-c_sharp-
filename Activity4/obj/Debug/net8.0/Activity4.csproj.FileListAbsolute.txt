@@ -1,0 +1,14 @@
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\bin\Debug\net8.0\Activity4.exe
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\bin\Debug\net8.0\Activity4.deps.json
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\bin\Debug\net8.0\Activity4.runtimeconfig.json
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\bin\Debug\net8.0\Activity4.dll
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\bin\Debug\net8.0\Activity4.pdb
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.GeneratedMSBuildEditorConfig.editorconfig
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.AssemblyInfoInputs.cache
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.AssemblyInfo.cs
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.csproj.CoreCompileInputs.cache
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.dll
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\refint\Activity4.dll
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.pdb
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\Activity4.genruntimeconfig.cache
+D:\unicom_tic Acitivity\C#\lap_activity3\Activity4\obj\Debug\net8.0\ref\Activity4.dll
